@@ -1,0 +1,121 @@
+:root {
+    --clr-primary-hsl-600: 185, 75%, 39%;
+    --clr-primary-hsl-950: 229, 23%, 23%;
+    --clr-primary-hsl-500: 227, 10%, 46%;
+    --clr-neutral-hsl-100: 225, 10%, 92%;
+
+    --clr-primary-600: hsl(var(--clr-primary-hsl-600));
+    --clr-primary-950: hsl(var(--clr-primary-hsl-950));
+    --clr-primary-500: hsl(var(--clr-primary-hsl-500));
+    --clr-neutral-100: hsl(var(--clr-neutral-hsl-100));
+
+    --fw-regular: 400;
+    --fw-bold: 700;
+    --fs-400: 1.125rem;
+    --font-family-default: "Kumbh Sans", sans-serif;
+}
+
+*::before,
+*::after,
+* {
+    box-sizing: border-box;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font: inherit;
+}
+
+img,
+svg {
+    width: 100%;
+}
+
+body {
+    background-image: url(../images/bg-pattern-top.svg), url(../images/bg-pattern-bottom.svg);
+    background-color: var(--clr-primary-600);
+    font-family: var(--font-family-default);
+    font-size: var(--fs-400);
+    display: grid;
+    height: 100vh;
+    place-items: center;
+}
+
+main {
+    max-width: 30rem;
+    background: white;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image-section {
+    background: url('../images/bg-pattern-card.svg')
+}
+
+.profile-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid var(--clr-neutral-100);
+}
+
+.profile-image {
+    position: absolute;
+    left: calc((100% - 128px) / 2);
+    bottom: calc(128px / 1.35);
+}
+
+.profile-image img {
+    width: 128px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 6px solid white;
+}
+
+.profile-name {
+    font-weight: var(--fw-bold);
+    font-size: 24px;
+    padding-block-start: 4rem;
+    padding-block-end: 1rem;
+}
+
+.profile-age {
+    color: var(--clr-primary-500);
+    font-weight: var(--fw-regular);
+    padding-inline-start: .2rem;
+}
+
+.profile-location {
+    color: var(--clr-primary-500);
+    padding-block-end: 1.5rem;
+}
+
+.stats-section {
+    padding: 2rem;
+}
+
+.stats-section {
+    display: flex;
+    justify-content: space-around;
+}
+
+.stats-section .stat p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: var(--fw-bold);
+}
+
+.stats-section span {
+    color: var(--clr-primary-500);
+    font-weight: var(--fw-regular);
+}
+
+@media (min-width: 50rem){
+    main{
+        width: 26rem;
+    }
+}
